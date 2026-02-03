@@ -1,0 +1,12 @@
+# Core dependencies
+requests==2.31.0
+sentence-transformers==2.3.1
+numpy==1.24.3
+msgpack==1.0.7
+
+# Optional LLM providers (install only if needed)
+openai==1.12.0
+anthropic==0.18.1
+
+# Utility dependencies
+pathlib2==2.3.7; python_version < '3.4'
